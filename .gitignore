@@ -1,0 +1,10 @@
+.venv/
+.env
+.langgraph_api/
+__pycache__/
+*.db
+
+tinytuya.json
+devices.json
+snapshot.json
+tuya-raw.json
