@@ -8,3 +8,6 @@ tinytuya.json
 devices.json
 snapshot.json
 tuya-raw.json
+
+
+*.egg-info/
