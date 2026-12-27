@@ -11,3 +11,5 @@ tuya-raw.json
 
 
 *.egg-info/
+# Application logs
+logs/

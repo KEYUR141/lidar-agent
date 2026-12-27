@@ -1,6 +1,11 @@
+import logging
+
 from .base import VacuumInterface, VacuumStatus
 import tinytuya
 from lidar_agent.config import settings
+
+logger = logging.getLogger(__name__)
+
 
 class TuyaVacuum(VacuumInterface):
 
@@ -36,8 +41,8 @@ class TuyaVacuum(VacuumInterface):
                 },
                 total_runs=int(dps.get("30", 0))
             )
-        except Exception as e:
-            print(f"Error getting status from Tuya device: {e}")
+        except Exception:
+            logger.exception("Error getting status from Tuya device")
             return VacuumStatus(
             state="unknown",
             battery=0,
@@ -57,29 +62,29 @@ class TuyaVacuum(VacuumInterface):
                 "9": suction, 
                 "10": cistern})
             return "Cleaning started on Tuya device."
-        except Exception as e:
-            print(f"Error starting clean on Tuya device: {e}")
+        except Exception:
+            logger.exception("Error starting clean on Tuya device")
             return "Failed to start cleaning."
     def pause(self):
         try:
             self.device.set_value({"2": True})
             return "Cleaning paused on Tuya device."
-        except Exception as e:
-            print(f"Error pausing clean on Tuya device: {e}")
+        except Exception:
+            logger.exception("Error pausing clean on Tuya device")
             return "Failed to pause cleaning."
 
     def return_to_dock(self):
         try:
             self.device.set_value("3", True)
             return "Returning to dock on Tuya device."
-        except Exception as e:
-            print(f"Error returning to dock on Tuya device: {e}")
+        except Exception:
+            logger.exception("Error returning to dock on Tuya device")
             return "Failed to return to dock."
         
     def seek(self):
         try:
             self.device.set_value("11", True)
             return "Beep! Tuya Pro S2 Located."
-        except Exception as e:
-            print(f"Error seeking Tuya device: {e}")
+        except Exception:
+            logger.exception("Error seeking Tuya device")
             return "Failed to seek Tuya device."

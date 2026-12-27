@@ -1,0 +1,107 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Length 1898 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+15 TL
+(Eureka Forbes SmartClean Pro S2 \(RPD3Z2-31-EFL\) - User & Maintenance Manual) Tj
+T* (Model: SmartClean with Home Mapping Pro S2 \(LiDAR 3.0 + 3S Wet Mopping\)) Tj
+T* () Tj
+T* (1. TECHNICAL SPECIFICATIONS) Tj
+T* (- Model Identifier: Eureka Forbes SmartClean Pro S2 \(RPD3Z2-31-EFL\)) Tj
+T* (- Navigation: LiDAR 3.0 \(360-degree real-time home mapping\)) Tj
+T* (- Maximum Suction Power: Up to 9,000 Pa \(closed, gentle, normal, strong\)) Tj
+T* (- Water Tank \(Cistern\): 300 ml electronic 3S mopping \(closed, low, middle, high\)) Tj
+T* (- Battery: 5,000 mAh Li-ion \(up to 5 hours runtime in Gentle/Quiet mode\)) Tj
+T* (- Charging Time: Approximately 5 to 6 hours for full charge) Tj
+T* (- Wi-Fi Requirement: 2.4 GHz Wi-Fi only \(5 GHz is not supported during pairing\)) Tj
+T* () Tj
+T* (2. SETUP, PAIRING & FIRST-TIME MAPPING) Tj
+T* (- Initial Charge: Charge fully \(4-6 hours\) before first run. Keep 0.5 m clear on) Tj
+T* (  each side of the dock and 1.5 m clear in front.) Tj
+T* (- Wi-Fi Pairing \(Smart Life / Eureka Forbes App\): Connect to 2.4 GHz Wi-Fi.) Tj
+T* (  Hold Power + Home buttons for ~5 seconds until Wi-Fi indicator blinks.) Tj
+T* (- First-Time Mapping: Open room doors, clear floor cables, and run a Smart clean) Tj
+T* (  cycle so LiDAR 3.0 maps your floor plan, rooms, and Virtual Walls/No-Go Zones.) Tj
+T* () Tj
+T* (3. CLEANING MODES & CONTROLS) Tj
+T* (- smart: Full-home automated LiDAR path planning.) Tj
+T* (- zone: Clean specific rectangular zones drawn on the map.) Tj
+T* (- pose: Pin & Go to a specific coordinate for spot cleaning.) Tj
+T* (- part: Focused high-suction cleaning around the current spot.) Tj
+T* (- chargego: Stops cleaning and returns to the charging dock.) Tj
+T* (- Suction levels: closed \(mop-only\), gentle, normal, strong \(9,000 Pa\).) Tj
+T* (- Cistern \(water\) levels: closed \(dry vacuum\), low, middle, high.) Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 1902 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+15 TL
+(4. ROUTINE MAINTENANCE & CONSUMABLE LIFESPANS) Tj
+T* (- Dust Box: Empty after every clean and wipe dry.) Tj
+T* (- HEPA Filter: Clean weekly \(~9,000 min / 150 hr rated lifespan\). Tap gently) Tj
+T* (  against a hard surface to dislodge dust.) Tj
+T* (  WARNING: Do NOT wash the HEPA filter with water unless explicitly marked) Tj
+T* (  washable, as moisture damages filtration fibers and blocks suction airflow.) Tj
+T* (- Main Roller Brush: Clean weekly \(~18,000 min / 300 hr rated lifespan\).) Tj
+T* (  Remove brush guard and cut tangled hair/threads with the cleaning blade.) Tj
+T* (- Side / Edge Brush: Check bi-weekly \(~12,000 min / 200 hr rated lifespan\).) Tj
+T* (  Pull off brush to clear wrapped hair around pivot; replace if bristles bend.) Tj
+T* (- Mop / Duster Cloth: Rinse after every mop \(~9,000 min / 150 hr lifespan\)) Tj
+T* (  and air-dry completely before storing.) Tj
+T* (- Sensors & Contacts: Monthly, wipe LiDAR turret, cliff sensors, and) Tj
+T* (  charging electrodes on both robot and dock with a dry microfiber cloth.) Tj
+T* () Tj
+T* (5. TROUBLESHOOTING COMMON ERRORS) Tj
+T* (- Main or Side Brush Jammed: Robot stops, beeps, or reports brush error.) Tj
+T* (  Fix: Power off, flip robot, remove brush cover, clear hair from bearings.) Tj
+T* (- Low Suction / Strained Motor: Dirt left behind or high-pitched motor.) Tj
+T* (  Fix: Empty dust box, tap out HEPA filter, check bottom suction inlet.) Tj
+T* (- Charging Failure / Dock Not Found: Clean charging pins on robot & dock;) Tj
+T* (  verify dock power and 0.5 m side / 1.5 m front clearance.) Tj
+T* (- Wi-Fi Offline / Unreachable: Verify 2.4 GHz Wi-Fi, robot powered on,) Tj
+T* (  and no router client isolation.) Tj
+T* () Tj
+T* (6. CUSTOMER SUPPORT) Tj
+T* (- Eureka Forbes Helpline / WhatsApp: 7039883333) Tj
+T* (- App Support: Available inside Smart Life / Eureka Forbes device settings.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000142 00000 n 
+0000002092 00000 n 
+0000002218 00000 n 
+0000004172 00000 n 
+0000004298 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4347
+%%EOF
